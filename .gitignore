@@ -216,3 +216,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Project runtime data
+elderly_fall_detection.db
+*.db
+data/
+logs/*.log
+screenshots/*.jpg
+screenshots/*.jpeg
+screenshots/*.png
